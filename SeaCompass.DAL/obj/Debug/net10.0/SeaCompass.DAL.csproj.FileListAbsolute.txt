@@ -1,0 +1,14 @@
+C:\projects\SeaCompass.DAL\bin\Debug\net10.0\SeaCompass.DAL.deps.json
+C:\projects\SeaCompass.DAL\bin\Debug\net10.0\SeaCompass.DAL.runtimeconfig.json
+C:\projects\SeaCompass.DAL\bin\Debug\net10.0\SeaCompass.DAL.dll
+C:\projects\SeaCompass.DAL\bin\Debug\net10.0\SeaCompass.DAL.pdb
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.csproj.AssemblyReference.cache
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.AssemblyInfoInputs.cache
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.AssemblyInfo.cs
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.csproj.CoreCompileInputs.cache
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.dll
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\refint\SeaCompass.DAL.dll
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.pdb
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\SeaCompass.DAL.genruntimeconfig.cache
+C:\projects\SeaCompass.DAL\obj\Debug\net10.0\ref\SeaCompass.DAL.dll

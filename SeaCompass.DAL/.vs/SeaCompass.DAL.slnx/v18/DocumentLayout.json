@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projects\\SeaCompass.DAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\region.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\facility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\facility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\beachimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\beachimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\beach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\beach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\appimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\appimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|c:\\projects\\seacompass.dal\\entities\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B51FE998-AE55-9A92-E664-FEBB7E5D195B}|SeaCompass.DAL.csproj|solutionrelative:entities\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "Entities\\Role.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Role.cs",
+              "RelativeToolTip": "Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:45:21.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "Entities\\Review.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Review.cs",
+              "RelativeToolTip": "Entities\\Review.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T17:45:03.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Entities\\User.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\User.cs",
+              "RelativeToolTip": "Entities\\User.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:56:57.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\AppDbContext.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Context\\AppDbContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:55:28.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Beach.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Beach.cs",
+              "RelativeDocumentMoniker": "Entities\\Beach.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Beach.cs",
+              "RelativeToolTip": "Entities\\Beach.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:38:22.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppImage.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\AppImage.cs",
+              "RelativeDocumentMoniker": "Entities\\AppImage.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\AppImage.cs",
+              "RelativeToolTip": "Entities\\AppImage.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:53:12.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Region.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Region.cs",
+              "RelativeDocumentMoniker": "Entities\\Region.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Region.cs",
+              "RelativeToolTip": "Entities\\Region.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:47:05.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Facility.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Facility.cs",
+              "RelativeDocumentMoniker": "Entities\\Facility.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Facility.cs",
+              "RelativeToolTip": "Entities\\Facility.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:44:59.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BeachImage.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\BeachImage.cs",
+              "RelativeDocumentMoniker": "Entities\\BeachImage.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\BeachImage.cs",
+              "RelativeToolTip": "Entities\\BeachImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:39:03.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Alert.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Alert.cs",
+              "RelativeDocumentMoniker": "Entities\\Alert.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Alert.cs",
+              "RelativeToolTip": "Entities\\Alert.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:37:58.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\projects\\SeaCompass.DAL\\Entities\\Activity.cs",
+              "RelativeDocumentMoniker": "Entities\\Activity.cs",
+              "ToolTip": "C:\\projects\\SeaCompass.DAL\\Entities\\Activity.cs",
+              "RelativeToolTip": "Entities\\Activity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:37:13.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
