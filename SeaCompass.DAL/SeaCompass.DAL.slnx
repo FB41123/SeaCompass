@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="../SeaCompass.API/SeaCompass.API.csproj" Id="0c6f2ef1-886b-4f38-89e5-47a3aa6babc7" />
-  <Project Path="../SeaCompass.BLL/SeaCompass.BLL.csproj" Id="9b399b54-eccc-46d5-8aca-b05b228281b4" />
-  <Project Path="SeaCompass.DAL.csproj" />
-</Solution>
