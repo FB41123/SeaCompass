@@ -1,6 +1,0 @@
-@SeaCompass.API_HostAddress = http://localhost:5216
-
-GET {{SeaCompass.API_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
